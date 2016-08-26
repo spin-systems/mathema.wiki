@@ -1,0 +1,1 @@
+On page 18 (4/65) of [Fundamentals of Tensor Algebra and Analysis](http://link.springer.com/chapter/10.1007%2F978-3-319-33455-4_3)
